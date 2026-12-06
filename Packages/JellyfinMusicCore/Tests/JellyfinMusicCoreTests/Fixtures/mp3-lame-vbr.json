@@ -1,0 +1,15 @@
+{
+  "appleValidFrames": 441000,
+  "audioStart": 417,
+  "channels": 2,
+  "delay": 576,
+  "fileLength": 107711,
+  "frames": 384,
+  "kind": "mp3",
+  "padding": 792,
+  "priming": 576,
+  "sampleRate": 44100,
+  "sourceSamples": 441000,
+  "tag": "Xing",
+  "totalSamples": 441000
+}

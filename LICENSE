@@ -1,0 +1,29 @@
+FinMusic
+Copyright (c) 2026 Andy. All rights reserved.
+
+This repository is published so that it can be read and evaluated as a
+course submission. It is not open-source software.
+
+You may view the contents of this repository and, for the purpose of
+evaluating the submission, build and run the application on your own
+devices.
+
+No other rights are granted. In particular, without the copyright holder's
+prior written permission you may not:
+
+  - copy, modify, merge or redistribute the source code, documentation,
+    artwork, app icon, screenshots or any other part of this repository,
+    in whole or in part;
+  - publish or distribute the application or anything derived from it,
+    including through an app store;
+  - use the source code or documentation to train, fine-tune or evaluate
+    machine-learning models.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+FinMusic is an independent project. It is not affiliated with or endorsed by
+the Jellyfin project. "Jellyfin" is a name of its respective owners.

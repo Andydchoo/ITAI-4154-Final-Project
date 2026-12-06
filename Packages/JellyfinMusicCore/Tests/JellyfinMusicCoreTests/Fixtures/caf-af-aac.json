@@ -1,0 +1,10 @@
+{
+  "applePriming": 2112,
+  "appleValidFrames": 132300,
+  "bits": 16,
+  "channels": 2,
+  "container": "caf",
+  "fileLength": 18384,
+  "sampleRate": 44100,
+  "sourceSamples": 132300
+}

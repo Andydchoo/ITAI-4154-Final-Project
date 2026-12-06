@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./**/.env*)",
+      "Read(./**/Local.xcconfig)",
+      "Read(./**/*.local.xcconfig)",
+      "Read(./**/*.p12)",
+      "Read(./**/*.mobileprovision)",
+      "Read(./**/*.provisionprofile)"
+    ]
+  }
+}

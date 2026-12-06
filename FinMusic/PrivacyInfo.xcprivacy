@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Privacy manifest for the FinMusic app (Phase 09; disk-space reason fixed in Phase 17). It
+  also covers the statically linked JellyfinMusicCore package. No tracking and no collected data: nothing leaves the iPhone
+  except requests to the user's own Jellyfin server and, when the user turns it on, LRCLIB
+  lookups (title, artist, album, length). Crash reports stay on the device unless the user
+  shares the diagnostics file. Required-reason APIs:
+  - UserDefaults (CA92.1): the app's own settings.
+  - File timestamps (C617.1): the artwork cache's last-use times, inside the app container.
+  - Disk space (85F4.1): showing the free space on the iPhone ("Available on iPhone") in
+    Downloads › Storage. FinMusic doesn't change what it does based on free space, so
+    E174.1 doesn't apply (Phase 17).
+-->
+<plist version="1.0">
+<dict>
+	<key>NSPrivacyTracking</key>
+	<false/>
+	<key>NSPrivacyTrackingDomains</key>
+	<array/>
+	<key>NSPrivacyCollectedDataTypes</key>
+	<array/>
+	<key>NSPrivacyAccessedAPITypes</key>
+	<array>
+		<dict>
+			<key>NSPrivacyAccessedAPIType</key>
+			<string>NSPrivacyAccessedAPICategoryUserDefaults</string>
+			<key>NSPrivacyAccessedAPITypeReasons</key>
+			<array>
+				<string>CA92.1</string>
+			</array>
+		</dict>
+		<dict>
+			<key>NSPrivacyAccessedAPIType</key>
+			<string>NSPrivacyAccessedAPICategoryFileTimestamp</string>
+			<key>NSPrivacyAccessedAPITypeReasons</key>
+			<array>
+				<string>C617.1</string>
+			</array>
+		</dict>
+		<dict>
+			<key>NSPrivacyAccessedAPIType</key>
+			<string>NSPrivacyAccessedAPICategoryDiskSpace</string>
+			<key>NSPrivacyAccessedAPITypeReasons</key>
+			<array>
+				<string>85F4.1</string>
+			</array>
+		</dict>
+	</array>
+</dict>
+</plist>

@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FinMusic — Support</title>
+  <meta name="description" content="Help for FinMusic: adding your Jellyfin server, remote access, downloads, lyrics, and how to contact the developer.">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#b9a4f8">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#322973">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FinMusic">
+  <meta property="og:title" content="FinMusic — Support">
+  <meta property="og:description" content="Help for FinMusic: adding your Jellyfin server, remote access, downloads, lyrics, and how to contact the developer.">
+  <!-- The preview image: replace this relative path with the full address once the site is published (docs/WEBSITE.md). -->
+  <meta property="og:image" content="assets/preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The FinMusic icon: a translucent jellyfish with two oval eyes and two music notes for legs, on a lavender-to-blue background">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="favicon.ico">
+  <link rel="apple-touch-icon" href="assets/icon.png">
+</head>
+<body class="page">
+  <header class="site-header">
+    <div class="wrap">
+      <nav class="nav" aria-label="Site">
+        <a class="brand" href="index.html"><img src="assets/icon-96.png" alt="" width="32" height="32">FinMusic</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="support.html" aria-current="page">Support</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+      <div class="page-title">
+        <h1>Support</h1>
+        <p>Answers to the common questions, and how to reach the developer.</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="prose">
+    <h2>Contact</h2>
+    <p class="notice">Email: <span class="muted">[project contact placeholder]</span><br>Postal address: <span class="muted">[placeholder, if required where you live]</span></p>
+    <p class="small">Please don't send passwords or server addresses by email. If a problem repeats, say which iPhone and iOS version you use and what you did before it happened.</p>
+
+    <h2>Getting started</h2>
+    <div class="faq">
+      <details class="qa">
+        <summary>What do I need?</summary>
+        <p>A Jellyfin server (version 10.9 or newer) with an account for you, and an iPhone with iOS 18 or later. FinMusic does not host music; it plays the music on your server.</p>
+      </details>
+
+      <details class="qa">
+        <summary>How do I add my server?</summary>
+        <p>Open Settings (the gear in the top corner) › Add Server. Enter the address as you would in a browser, for example <code>http://192.168.1.20:8096</code> at home or <code>https://music.example.com</code> from anywhere, then sign in with your Jellyfin username and password.</p>
+      </details>
+
+      <details class="qa">
+        <summary>Can I use the app away from home?</summary>
+        <p>Yes, if your server is reachable from the internet over HTTPS. Add that address with Settings › your server › Add Address. FinMusic checks that every address belongs to the same server before it signs in, and switches between addresses as your connection changes.</p>
+      </details>
+
+      <details class="qa">
+        <summary>Why won't a plain http:// address connect when I'm not at home?</summary>
+        <p>iOS allows unencrypted connections only to private, local addresses. For a public address, use HTTPS with a valid certificate, or a VPN service that provides HTTPS.</p>
+      </details>
+
+      <details class="qa">
+        <summary>Why does iOS ask for Local Network permission?</summary>
+        <p>Because you added a server with a private address. FinMusic uses the permission only to reach that server.</p>
+      </details>
+    </div>
+
+    <h2>Playing and downloading</h2>
+    <div class="faq">
+      <details class="qa">
+        <summary>How do downloads work?</summary>
+        <p>Download a song, an album or a playlist from its menu. Downloads play without a connection and are never removed automatically. Smart Cache, in Settings › Downloads, additionally keeps songs you play often, within the size you choose; you can limit it to Wi‑Fi.</p>
+      </details>
+
+      <details class="qa">
+        <summary>What do the audio quality settings mean?</summary>
+        <p>Original plays your files unchanged whenever the iPhone can play the format. High (AAC 256 kbps) and Data Saver (AAC 128 kbps) ask your server to convert on the fly. Each is set separately for Wi‑Fi streaming, cellular streaming, downloads and Smart Cache.</p>
+      </details>
+
+      <details class="qa">
+        <summary>Is playback gapless?</summary>
+        <p>Where the format allows it, yes. Converted streams and some file types have a short gap.</p>
+      </details>
+
+      <details class="qa">
+        <summary>What does Volume Normalization do?</summary>
+        <p>It uses the loudness analysis your Jellyfin server stores for each song so songs play at a similar level. Songs are only turned down, never up. It is off by default.</p>
+      </details>
+    </div>
+
+    <h2>Lyrics, privacy and diagnostics</h2>
+    <div class="faq">
+      <details class="qa">
+        <summary>Where do lyrics come from?</summary>
+        <p>From your Jellyfin server. If you turn on the LRCLIB option in Settings › Lyrics, FinMusic also asks lrclib.net when your server has none, sending only the song's title, artist, album and length. See the <a href="privacy.html">privacy policy</a>.</p>
+      </details>
+
+      <details class="qa">
+        <summary>Does FinMusic collect any data?</summary>
+        <p>No. It talks to your own server, and to LRCLIB only if you turn that on. There are no analytics, ads or accounts with the developer.</p>
+      </details>
+
+      <details class="qa">
+        <summary>Something crashed. How can I help you find out why?</summary>
+        <p>Settings › Diagnostics can build a text file with FinMusic's logs (addresses, names and tokens are removed). Read it first if you like; sharing it is your choice. If you want to send it with a bug report, use the share sheet and send it to the contact above.</p>
+      </details>
+    </div>
+
+    <h2>About Jellyfin</h2>
+    <p>FinMusic is an independent app and is not affiliated with the Jellyfin project. For help with the server itself, see <a href="https://jellyfin.org" rel="noopener">jellyfin.org</a>.</p>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>© 2026 [developer name placeholder]. FinMusic is independent and not affiliated with the Jellyfin project.</p>
+      <p><a href="index.html">FinMusic</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a></p>
+    </div>
+  </footer>
+</body>
+</html>

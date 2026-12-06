@@ -1,0 +1,15 @@
+{
+  "appleValidFrames": 367152,
+  "audioStart": 417,
+  "channels": 2,
+  "delay": 576,
+  "fileLength": 133746,
+  "frames": 319,
+  "kind": "mp3",
+  "padding": 912,
+  "priming": 576,
+  "sampleRate": 44100,
+  "sourceSamples": 366000,
+  "tag": "Info",
+  "totalSamples": 366000
+}

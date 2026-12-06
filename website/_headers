@@ -1,0 +1,15 @@
+# Response headers for the FinMusic website. Cloudflare Pages reads this file from the published
+# folder; hosts that do not know it ignore it. See docs/WEBSITE.md.
+#
+# Caching is left at the host's default on purpose: Cloudflare Pages lets browsers re-check every
+# file on each visit, and its documentation advises against longer lifetimes for files whose names
+# do not change with their content (style.css, the images).
+#
+# The Content-Security-Policy lets a page load only its own stylesheet and images from this site:
+# no script, no font, no frame, nothing from another host. It makes the pages' "no tracking" a rule
+# the browser enforces. If an image or style from another host is ever added on purpose, this line
+# must be widened, or the browser will block it.
+
+/*
+  Content-Security-Policy: default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'
+  X-Frame-Options: DENY

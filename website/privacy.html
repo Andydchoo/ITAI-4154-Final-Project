@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FinMusic — Privacy Policy</title>
+  <meta name="description" content="FinMusic's privacy policy: the app collects no data. It talks only to your own Jellyfin server, and to LRCLIB only if you turn that on.">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#b9a4f8">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#322973">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FinMusic">
+  <meta property="og:title" content="FinMusic — Privacy Policy">
+  <meta property="og:description" content="FinMusic's privacy policy: the app collects no data. It talks only to your own Jellyfin server, and to LRCLIB only if you turn that on.">
+  <!-- The preview image: replace this relative path with the full address once the site is published (docs/WEBSITE.md). -->
+  <meta property="og:image" content="assets/preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The FinMusic icon: a translucent jellyfish with two oval eyes and two music notes for legs, on a lavender-to-blue background">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="favicon.ico">
+  <link rel="apple-touch-icon" href="assets/icon.png">
+</head>
+<body class="page">
+  <header class="site-header">
+    <div class="wrap">
+      <nav class="nav" aria-label="Site">
+        <a class="brand" href="index.html"><img src="assets/icon-96.png" alt="" width="32" height="32">FinMusic</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+        <a href="support.html">Support</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+      <div class="page-title">
+        <h1>Privacy Policy</h1>
+        <p>Effective date: [placeholder]. Draft, not yet published.</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="prose">
+    <p class="lead">FinMusic collects no data. The app runs on your iPhone and talks to the Jellyfin server you add. The developer has no server of their own, receives nothing from the app, and uses no analytics, advertising or tracking.</p>
+
+    <h2>Who is responsible</h2>
+    <p>FinMusic is published by <span class="muted">[developer legal name placeholder]</span>. Contact: <span class="muted">[project contact placeholder]</span>.</p>
+
+    <h2>Your Jellyfin server</h2>
+    <p>When you add a server, FinMusic signs in to it with the username and password you enter. The server returns an access token, which FinMusic stores in the iPhone's Keychain together with the server's address. FinMusic connects only to the addresses you add, and only after the server has identified itself as the one you set up. While you use the app it sends your server the same things a Jellyfin client normally does: requests for your library, artwork, lyrics and audio; play reports; your favorites; and the playlist changes you make. What your server keeps is governed by your server, not by this policy.</p>
+    <p>Your password is used once for signing in and is not stored. Removing a server in Settings deletes everything FinMusic kept for it on your iPhone: the token, the library copy, downloads, caches and listening history.</p>
+
+    <h2>What stays on your iPhone</h2>
+    <ul>
+      <li>A copy of your library's metadata, so browsing and search work instantly and offline.</li>
+      <li>Downloads and the Smart Cache, so music plays without a connection.</li>
+      <li>Your listening history, which FinMusic uses on the device for Home shelves such as Recently Played, Heavy Rotation and the Smart Playlists. It is never uploaded anywhere.</li>
+      <li>Your playback queue and position, your settings, recent searches, and the artwork and lyrics caches.</li>
+    </ul>
+    <p>None of this leaves the device, except as described under "Your Jellyfin server" above.</p>
+
+    <h2>Lyrics from LRCLIB (optional, off by default)</h2>
+    <p>Lyrics normally come from your server. In Settings › Lyrics you can turn on a lookup at LRCLIB (<a href="https://lrclib.net" rel="noopener">lrclib.net</a>), a public lyrics service run by a third party. When it is on and your server has no lyrics for a song, FinMusic sends that song's title, artist, album and length to LRCLIB over an encrypted connection, and nothing else. Lyrics found this way are cached on your iPhone. LRCLIB's own policies apply to what it does with requests. Turning the setting off stops all lookups.</p>
+
+    <h2>Crash reports and the Diagnostics file</h2>
+    <p>Save Crash Reports in Settings is off by default. If you turn it on, iOS crash and hang reports for FinMusic are kept on your iPhone (at most 20, excluded from backups); turning it off deletes them. Settings › Diagnostics can build a text file with those reports and FinMusic's own logs, with server addresses, names and tokens removed. The file is offered to you through the share sheet. Nothing is sent automatically; the file leaves your iPhone only if you choose to share it, and only to the destination you pick. Support does not ask for this file.</p>
+
+    <h2>Local network permission</h2>
+    <p>If you add a server with a private address, iOS asks for Local Network permission. FinMusic uses it only to reach that server. It does not scan or browse your network.</p>
+
+    <h2>What FinMusic does not do</h2>
+    <ul>
+      <li>No analytics, advertising or tracking, and no third-party SDKs.</li>
+      <li>No account with the developer, and no server run by the developer.</li>
+      <li>No access to your location, contacts, photos or microphone.</li>
+      <li>No purchases in this version. Any future purchase would be handled by Apple under Apple's terms; the developer would receive only Apple's anonymous sales reports.</li>
+    </ul>
+
+    <h2>Children</h2>
+    <p>FinMusic is not directed at children and has no features for creating accounts or sharing content.</p>
+
+    <h2>Changes</h2>
+    <p>If FinMusic ever changes what it sends or stores, this policy and the App Store privacy details will change first, and the change will be noted here with a new effective date.</p>
+
+    <h2>Contact</h2>
+    <p><span class="muted">[project contact placeholder]</span></p>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>© 2026 [developer name placeholder]. FinMusic is independent and not affiliated with the Jellyfin project.</p>
+      <p><a href="index.html">FinMusic</a> · <a href="terms.html">Terms of Use</a> · <a href="support.html">Support</a></p>
+    </div>
+  </footer>
+</body>
+</html>

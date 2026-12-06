@@ -1,0 +1,17 @@
+{
+  "applePriming": 1024,
+  "appleValidFrames": 44100,
+  "bits": 16,
+  "boxes": [
+    "ftyp",
+    "free",
+    "mdat",
+    "moov"
+  ],
+  "channels": 6,
+  "container": "m4a",
+  "fileLength": 11995,
+  "moovAtEnd": true,
+  "sampleRate": 44100,
+  "sourceSamples": 44100
+}

@@ -1,0 +1,422 @@
+{
+  "Items": [
+    {
+      "Id": "5088f81a817559d69e140a6973e4b4fa",
+      "Name": "Harbor Lights",
+      "Type": "Audio",
+      "People": [
+        {
+          "Name": "Elena Varga",
+          "Type": "Composer"
+        },
+        {
+          "Name": "Aurora Field",
+          "Type": "Artist"
+        }
+      ],
+      "Album": "Low Tide Signals",
+      "AlbumId": "243160483b88514c907906f227aedf50",
+      "AlbumPrimaryImageTag": "sample-24316048",
+      "AlbumArtist": "Aurora Field",
+      "Artists": [
+        "Aurora Field"
+      ],
+      "IndexNumber": 1,
+      "ParentIndexNumber": 1,
+      "ProductionYear": 2019,
+      "RunTimeTicks": 2541234567,
+      "Container": "flac",
+      "NormalizationGain": -9.4,
+      "AlbumNormalizationGain": -8.1
+    },
+    {
+      "Id": "d594309a6af15452b311cbf174758e71",
+      "Name": "Undertow",
+      "Type": "Audio",
+      "Album": "Low Tide Signals",
+      "AlbumId": "243160483b88514c907906f227aedf50",
+      "AlbumPrimaryImageTag": "sample-24316048",
+      "AlbumArtist": "Aurora Field",
+      "Artists": [
+        "Aurora Field",
+        "Mira Solano"
+      ],
+      "IndexNumber": 2,
+      "ParentIndexNumber": 1,
+      "ProductionYear": 2019,
+      "RunTimeTicks": 2322469134,
+      "Container": "flac",
+      "NormalizationGain": -5.7,
+      "AlbumNormalizationGain": -8.1
+    },
+    {
+      "Id": "347b9d8358a75326b3493b686cd701fd",
+      "Name": "Tidepool Radio",
+      "Type": "Audio",
+      "Album": "Low Tide Signals",
+      "AlbumId": "243160483b88514c907906f227aedf50",
+      "AlbumPrimaryImageTag": "sample-24316048",
+      "AlbumArtist": "Aurora Field",
+      "Artists": [
+        "Aurora Field"
+      ],
+      "IndexNumber": 3,
+      "ParentIndexNumber": 1,
+      "ProductionYear": 2019,
+      "RunTimeTicks": 1673703701,
+      "Container": "flac",
+      "NormalizationGain": -2.0,
+      "AlbumNormalizationGain": -8.1
+    },
+    {
+      "Id": "17c2d1c1865b57a789086d72d0b2dacb",
+      "Name": "Morning Fog",
+      "Type": "Audio",
+      "Album": "Low Tide Signals",
+      "AlbumId": "243160483b88514c907906f227aedf50",
+      "AlbumPrimaryImageTag": "sample-24316048",
+      "AlbumArtist": "Aurora Field",
+      "Artists": [
+        "Aurora Field"
+      ],
+      "IndexNumber": 4,
+      "ParentIndexNumber": 1,
+      "ProductionYear": 2019,
+      "RunTimeTicks": 1594938268,
+      "Container": "mp3",
+      "NormalizationGain": 2.5,
+      "AlbumNormalizationGain": -8.1
+    },
+    {
+      "Id": "a3f556fe6f055729b0b4d351758bc7f2",
+      "Name": "Orbit",
+      "Type": "Audio",
+      "Album": "Paper Satellites",
+      "AlbumId": "d05406daf13957eeb64484a63e91a8d0",
+      "AlbumPrimaryImageTag": "sample-d05406da",
+      "AlbumArtist": "Aurora Field",
+      "Artists": [
+        "Aurora Field"
+      ],
+      "IndexNumber": 1,
+      "ParentIndexNumber": 1,
+      "ProductionYear": 2022,
+      "RunTimeTicks": 1981234567,
+      "Container": "flac",
+      "NormalizationGain": -3.6,
+      "AlbumNormalizationGain": -8.1
+    },
+    {
+      "Id": "926228316ae25bbe809713e3caa4ddbb",
+      "Name": "Folded Sky",
+      "Type": "Audio",
+      "Album": "Paper Satellites",
+      "AlbumId": "d05406daf13957eeb64484a63e91a8d0",
+      "AlbumPrimaryImageTag": "sample-d05406da",
+      "AlbumArtist": "Aurora Field",
+      "Artists": [
+        "Aurora Field"
+      ],
+      "IndexNumber": 2,
+      "ParentIndexNumber": 1,
+      "ProductionYear": 2022,
+      "RunTimeTicks": 2462469134,
+      "Container": "m4a",
+      "NormalizationGain": -8.9,
+      "AlbumNormalizationGain": -8.1
+    },
+    {
+      "Id": "78f43c9d414a59529155570142164d10",
+      "Name": "Signal Lost",
+      "Type": "Audio",
+      "Album": "Paper Satellites",
+      "AlbumId": "d05406daf13957eeb64484a63e91a8d0",
+      "AlbumPrimaryImageTag": "sample-d05406da",
+      "AlbumArtist": "Aurora Field",
+      "Artists": [
+        "Aurora Field"
+      ],
+      "IndexNumber": 3,
+      "ParentIndexNumber": 1,
+      "ProductionYear": 2022,
+      "RunTimeTicks": 2663703701,
+      "Container": "flac",
+      "NormalizationGain": -5.2,
+      "AlbumNormalizationGain": -8.1
+    },
+    {
+      "Id": "c458f9cd5e935368a54b6052124dca20",
+      "Name": "Wick & Ember",
+      "Type": "Audio",
+      "Album": "Lamplight Sessions",
+      "AlbumId": "1cf1136e8eee5ad591cdae03b3216560",
+      "AlbumPrimaryImageTag": "sample-1cf1136e",
+      "AlbumArtist": "The Copper Lanterns",
+      "Artists": [
+        "The Copper Lanterns"
+      ],
+      "IndexNumber": 1,
+      "ParentIndexNumber": 1,
+      "ProductionYear": 2017,
+      "RunTimeTicks": 2471234567,
+      "Container": "flac"
+    },
+    {
+      "Id": "2a2d57445c6f50cca0763ed5ab0e51a5",
+      "Name": "Copper Rain",
+      "Type": "Audio",
+      "Album": "Lamplight Sessions",
+      "AlbumId": "1cf1136e8eee5ad591cdae03b3216560",
+      "AlbumPrimaryImageTag": "sample-1cf1136e",
+      "AlbumArtist": "The Copper Lanterns",
+      "Artists": [
+        "The Copper Lanterns"
+      ],
+      "IndexNumber": 2,
+      "ParentIndexNumber": 1,
+      "ProductionYear": 2017,
+      "RunTimeTicks": 2532469134,
+      "Container": "ogg",
+      "NormalizationGain": -6.8,
+      "AlbumNormalizationGain": -8.1
+    },
+    {
+      "Id": "eda8bd3915105c65a81d2f592e818552",
+      "Name": "Slow Burn",
+      "Type": "Audio",
+      "Album": "Lamplight Sessions",
+      "AlbumId": "1cf1136e8eee5ad591cdae03b3216560",
+      "AlbumPrimaryImageTag": "sample-1cf1136e",
+      "AlbumArtist": "The Copper Lanterns",
+      "Artists": [
+        "The Copper Lanterns"
+      ],
+      "IndexNumber": 3,
+      "ParentIndexNumber": 1,
+      "ProductionYear": 2017,
+      "RunTimeTicks": 2523703701,
+      "Container": "flac",
+      "NormalizationGain": -3.1,
+      "AlbumNormalizationGain": -8.1
+    },
+    {
+      "Id": "74eee12943f65d2da73dd77283d39636",
+      "Name": "Last Call",
+      "Type": "Audio",
+      "Album": "Lamplight Sessions",
+      "AlbumId": "1cf1136e8eee5ad591cdae03b3216560",
+      "AlbumPrimaryImageTag": "sample-1cf1136e",
+      "AlbumArtist": "The Copper Lanterns",
+      "Artists": [
+        "The Copper Lanterns"
+      ],
+      "IndexNumber": 4,
+      "ParentIndexNumber": 1,
+      "ProductionYear": 2017,
+      "RunTimeTicks": 2654938268,
+      "Container": "flac",
+      "NormalizationGain": -8.4,
+      "AlbumNormalizationGain": -8.1
+    },
+    {
+      "Id": "1a885c3b795b52e5ae82de5737208565",
+      "Name": "Marigold",
+      "Type": "Audio",
+      "Album": "Salt & Saffron",
+      "AlbumId": "36420c4bc9f958a1842e6c61949ec70b",
+      "AlbumPrimaryImageTag": "sample-36420c4b",
+      "AlbumArtist": "Mira Solano",
+      "Artists": [
+        "Mira Solano"
+      ],
+      "IndexNumber": 1,
+      "ParentIndexNumber": 1,
+      "ProductionYear": 2023,
+      "RunTimeTicks": 2191234567,
+      "Container": "mp3",
+      "NormalizationGain": -4.7,
+      "AlbumNormalizationGain": -8.1
+    },
+    {
+      "Id": "68c595f47c6a5fb28f78f02502e6f18e",
+      "Name": "Spice Route",
+      "Type": "Audio",
+      "Album": "Salt & Saffron",
+      "AlbumId": "36420c4bc9f958a1842e6c61949ec70b",
+      "AlbumPrimaryImageTag": "sample-36420c4b",
+      "AlbumArtist": "Mira Solano",
+      "Artists": [
+        "Mira Solano"
+      ],
+      "IndexNumber": 2,
+      "ParentIndexNumber": 1,
+      "ProductionYear": 2023,
+      "RunTimeTicks": 2532469134,
+      "Container": "flac",
+      "NormalizationGain": -1.0,
+      "AlbumNormalizationGain": -8.1
+    },
+    {
+      "Id": "8f905aa33eec5830864f79ac5b10faac",
+      "Name": "Sea Glass",
+      "Type": "Audio",
+      "Album": "Salt & Saffron",
+      "AlbumId": "36420c4bc9f958a1842e6c61949ec70b",
+      "AlbumPrimaryImageTag": "sample-36420c4b",
+      "AlbumArtist": "Mira Solano",
+      "Artists": [
+        "Mira Solano"
+      ],
+      "IndexNumber": 3,
+      "ParentIndexNumber": 1,
+      "ProductionYear": 2023,
+      "RunTimeTicks": 2523703701,
+      "Container": "flac",
+      "NormalizationGain": -6.3,
+      "AlbumNormalizationGain": -8.1
+    },
+    {
+      "Id": "2d65ca24dc18543388aaa5d6d1f6a135",
+      "Name": "Due North",
+      "Type": "Audio",
+      "Album": "Coordinates",
+      "AlbumId": "2b403751125b5295ac122c4ebf816c0c",
+      "AlbumPrimaryImageTag": "sample-2b403751",
+      "AlbumArtist": "Northbound Echo",
+      "Artists": [
+        "Northbound Echo"
+      ],
+      "IndexNumber": 1,
+      "ParentIndexNumber": 1,
+      "ProductionYear": 2020,
+      "RunTimeTicks": 2261234567,
+      "Container": "wav",
+      "NormalizationGain": -2.6,
+      "AlbumNormalizationGain": -8.1
+    },
+    {
+      "Id": "7f84a4374d3c5ee490d880aa1080a459",
+      "Name": "Latitude",
+      "Type": "Audio",
+      "Album": "Coordinates",
+      "AlbumId": "2b403751125b5295ac122c4ebf816c0c",
+      "AlbumPrimaryImageTag": "sample-2b403751",
+      "AlbumArtist": "Northbound Echo",
+      "Artists": [
+        "Northbound Echo"
+      ],
+      "IndexNumber": 2,
+      "ParentIndexNumber": 1,
+      "ProductionYear": 2020,
+      "RunTimeTicks": 2322469134,
+      "Container": "flac",
+      "NormalizationGain": -7.9,
+      "AlbumNormalizationGain": -8.1
+    },
+    {
+      "Id": "ee4e3d79e1955a8da3b6665ab5008554",
+      "Name": "Compass Rose",
+      "Type": "Audio",
+      "Album": "Coordinates",
+      "AlbumId": "2b403751125b5295ac122c4ebf816c0c",
+      "AlbumPrimaryImageTag": "sample-2b403751",
+      "AlbumArtist": "Northbound Echo",
+      "Artists": [
+        "Northbound Echo"
+      ],
+      "IndexNumber": 3,
+      "ParentIndexNumber": 1,
+      "ProductionYear": 2020,
+      "RunTimeTicks": 1533703701,
+      "Container": "flac",
+      "NormalizationGain": -4.2,
+      "AlbumNormalizationGain": -8.1
+    },
+    {
+      "Id": "623bdd0b8fa45a87bbbc570a7821c0d1",
+      "Name": "Magnetic",
+      "Type": "Audio",
+      "Album": "Coordinates",
+      "AlbumId": "2b403751125b5295ac122c4ebf816c0c",
+      "AlbumPrimaryImageTag": "sample-2b403751",
+      "AlbumArtist": "Northbound Echo",
+      "Artists": [
+        "Northbound Echo"
+      ],
+      "IndexNumber": 4,
+      "ParentIndexNumber": 1,
+      "ProductionYear": 2020,
+      "RunTimeTicks": 2584938268,
+      "Container": "flac",
+      "NormalizationGain": -0.5,
+      "AlbumNormalizationGain": -8.1
+    },
+    {
+      "Id": "866067eb570f5b31af7c2f1b1bd8dff8",
+      "Name": "Contour Lines",
+      "Type": "Audio",
+      "Album": "Maps Without Borders",
+      "AlbumId": "0152de047a9e54609fb1e8b0966a18d0",
+      "AlbumPrimaryImageTag": "sample-0152de04",
+      "AlbumArtist": "Velvet Cartography",
+      "Artists": [
+        "Velvet Cartography"
+      ],
+      "IndexNumber": 1,
+      "ParentIndexNumber": 1,
+      "ProductionYear": 2021,
+      "RunTimeTicks": 2541234567,
+      "Container": "flac",
+      "NormalizationGain": -5.8,
+      "AlbumNormalizationGain": -8.1
+    },
+    {
+      "Id": "8e5d3b2b386258bbb5675ba34d4aec49",
+      "Name": "Terra Incognita",
+      "Type": "Audio",
+      "Album": "Maps Without Borders",
+      "AlbumId": "0152de047a9e54609fb1e8b0966a18d0",
+      "AlbumPrimaryImageTag": "sample-0152de04",
+      "AlbumArtist": "Velvet Cartography",
+      "Artists": [
+        "Velvet Cartography"
+      ],
+      "IndexNumber": 2,
+      "ParentIndexNumber": 1,
+      "ProductionYear": 2021,
+      "RunTimeTicks": 1612469134,
+      "Container": "m4a",
+      "NormalizationGain": -2.1,
+      "AlbumNormalizationGain": -8.1
+    },
+    {
+      "Id": "c36fa2ba9c235fa0831610dc439ce712",
+      "Name": "Legend",
+      "Type": "Audio",
+      "Album": "Maps Without Borders",
+      "AlbumId": "0152de047a9e54609fb1e8b0966a18d0",
+      "AlbumPrimaryImageTag": "sample-0152de04",
+      "AlbumArtist": "Velvet Cartography",
+      "Artists": [
+        "Velvet Cartography"
+      ],
+      "IndexNumber": 3,
+      "ParentIndexNumber": 1,
+      "ProductionYear": 2021,
+      "RunTimeTicks": 2313703701,
+      "Container": "flac",
+      "NormalizationGain": -7.4,
+      "AlbumNormalizationGain": -8.1
+    },
+    {
+      "Id": "b73fe90f0ca453c08e1587374cd5fe2b",
+      "Name": "Voice Memo 14",
+      "Type": "Audio",
+      "Container": "flac",
+      "NormalizationGain": -3.7,
+      "AlbumNormalizationGain": -8.1
+    }
+  ],
+  "TotalRecordCount": 22,
+  "StartIndex": 0
+}

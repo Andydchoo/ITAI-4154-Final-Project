@@ -1,0 +1,5 @@
+# FinMusic website: every page may be read by search engines.
+# A robots.txt only counts at the root of a host. A Sitemap line can be added once the site's
+# address is known (docs/WEBSITE.md).
+User-agent: *
+Allow: /

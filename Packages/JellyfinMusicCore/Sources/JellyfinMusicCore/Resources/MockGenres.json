@@ -1,0 +1,26 @@
+{
+  "Items": [
+    {
+      "Id": "7fbf0feacadca368eb5c9ef1ceb3607a",
+      "Name": "Ambient",
+      "Type": "MusicGenre"
+    },
+    {
+      "Id": "ac17761e8eb200db78083de424737ae3",
+      "Name": "Electronic",
+      "Type": "MusicGenre"
+    },
+    {
+      "Id": "7941c9e5d94ef3324d5653f6777f7f44",
+      "Name": "Folk",
+      "Type": "MusicGenre"
+    },
+    {
+      "Id": "8b84fe18adabfb384d783dde38fab786",
+      "Name": "Jazz",
+      "Type": "MusicGenre"
+    }
+  ],
+  "TotalRecordCount": 4,
+  "StartIndex": 0
+}

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FinMusic — Stream your Jellyfin library</title>
+  <meta name="description" content="FinMusic is an iPhone music player for your own Jellyfin server: offline downloads, gapless playback, synced lyrics and widgets. No account, no tracking.">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#b9a4f8">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#322973">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FinMusic">
+  <meta property="og:title" content="FinMusic — Stream your Jellyfin library">
+  <meta property="og:description" content="FinMusic is an iPhone music player for your own Jellyfin server: offline downloads, gapless playback, synced lyrics and widgets. No account, no tracking.">
+  <!-- The preview image: replace this relative path with the full address once the site is published (docs/WEBSITE.md). -->
+  <meta property="og:image" content="assets/preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The FinMusic icon: a translucent jellyfish with two oval eyes and two music notes for legs, on a lavender-to-blue background">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="favicon.ico">
+  <link rel="apple-touch-icon" href="assets/icon.png">
+</head>
+<body class="home">
+  <header class="site-header">
+    <div class="wrap">
+      <nav class="nav" aria-label="Site">
+        <a class="brand" href="index.html" aria-current="page"><img src="assets/icon-96.png" alt="" width="32" height="32">FinMusic</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="support.html">Support</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+      <div class="intro">
+        <img class="icon" src="assets/icon-336.jpg" alt="The FinMusic icon: a translucent jellyfish with two oval eyes and two music notes for legs, on a lavender-to-blue background" width="112" height="112">
+        <h1>FinMusic</h1>
+        <p class="tag">Stream your Jellyfin library.</p>
+        <p class="lead">FinMusic plays the music on your own Jellyfin server. Browse your whole library, keep albums on your iPhone for offline listening, and hear your files as they were encoded. It signs in to your account on your server and talks to nothing else: no sign-up, no tracking, no ads.</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="showcase" aria-labelledby="screenshots">
+      <div class="wrap">
+        <h2 class="vh" id="screenshots">Screenshots</h2>
+        <div class="phones" role="group" aria-labelledby="screenshots">
+          <!-- One hidden radio button per screenshot: on narrow screens it decides which one is in front. No script. -->
+          <input class="pick" type="radio" name="shot" id="shot-1" aria-labelledby="cap-1" checked>
+          <input class="pick" type="radio" name="shot" id="shot-2" aria-labelledby="cap-2">
+          <input class="pick" type="radio" name="shot" id="shot-3" aria-labelledby="cap-3">
+          <input class="pick" type="radio" name="shot" id="shot-4" aria-labelledby="cap-4">
+          <input class="pick" type="radio" name="shot" id="shot-5" aria-labelledby="cap-5">
+          <figure><label class="phone" for="shot-1"><img src="assets/screenshot-1.jpg" srcset="assets/screenshot-1-480.jpg 480w, assets/screenshot-1.jpg 660w" sizes="(min-width: 60.0625rem) 13rem, (min-width: 37rem) 14.9rem, 40vw" decoding="async" alt="Now Playing: a large album cover with the song title, artist, progress bar and playback controls on a dark background colored from the cover" width="660" height="1434"></label><figcaption id="cap-1">Now Playing</figcaption></figure>
+          <figure><label class="phone" for="shot-2"><img src="assets/screenshot-2.jpg" srcset="assets/screenshot-2-480.jpg 480w, assets/screenshot-2.jpg 660w" sizes="(min-width: 60.0625rem) 13rem, (min-width: 37rem) 14.9rem, 40vw" decoding="async" alt="The library's album grid, in light appearance" width="660" height="1434"></label><figcaption id="cap-2">Your library</figcaption></figure>
+          <figure><label class="phone" for="shot-3"><img src="assets/screenshot-3.jpg" srcset="assets/screenshot-3-480.jpg 480w, assets/screenshot-3.jpg 660w" sizes="(min-width: 60.0625rem) 13rem, (min-width: 37rem) 14.9rem, 40vw" decoding="async" alt="An album with its song list and a Play All button" width="660" height="1434"></label><figcaption id="cap-3">Albums</figcaption></figure>
+          <figure><label class="phone" for="shot-4"><img src="assets/screenshot-4.jpg" srcset="assets/screenshot-4-480.jpg 480w, assets/screenshot-4.jpg 660w" sizes="(min-width: 60.0625rem) 13rem, (min-width: 37rem) 14.9rem, 40vw" decoding="async" alt="Synced lyrics with the current line highlighted" width="660" height="1434"></label><figcaption id="cap-4">Synced lyrics</figcaption></figure>
+          <figure><label class="phone" for="shot-5"><img src="assets/screenshot-5.jpg" srcset="assets/screenshot-5-480.jpg 480w, assets/screenshot-5.jpg 660w" sizes="(min-width: 60.0625rem) 13rem, (min-width: 37rem) 14.9rem, 40vw" decoding="async" alt="Now Playing with the queue open, showing the songs up next" width="660" height="1434"></label><figcaption id="cap-5">Up Next</figcaption></figure>
+        </div>
+        <p class="note">The screenshots show FinMusic's built-in sample library with generated artwork, not a real music collection.</p>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <p class="notice">Requires a Jellyfin server (10.9 or newer) and an account on it, and an iPhone with iOS 18 or later. FinMusic is an independent client and is not affiliated with the Jellyfin project.</p>
+
+      <section aria-labelledby="features">
+        <h2 id="features">What it does</h2>
+        <ul class="features">
+          <li><h3>Your library, offline</h3><p>Download songs, albums and playlists; they play with no connection and are never removed automatically. Smart Cache keeps the songs you play often, within a size you choose.</p></li>
+          <li><h3>Sound</h3><p>Gapless playback where the format allows it. Volume Normalization from your server's loudness analysis, turning songs down, never up. Audio quality set separately for Wi‑Fi, cellular, downloads and Smart Cache.</p></li>
+          <li><h3>Private by design</h3><p>FinMusic connects only to the servers you add. No account with the developer, no analytics, no ads. Crash reports are off by default and stay on your iPhone.</p></li>
+          <li><h3>Lyrics and visuals</h3><p>Synced lyrics from your server, highlighted as the song plays. Now Playing takes its colors from the album cover. Home Screen and Lock Screen widgets with play and pause.</p></li>
+          <li><h3>Everyday</h3><p>Home with Recently Played, Heavy Rotation and recommendations; favorites and playlists that sync to your server; Smart Shuffle; search that forgives typos; more than one server, and more than one address per server.</p></li>
+          <li><h3>Optional lyrics lookup</h3><p>When your server has no lyrics for a song, FinMusic can ask LRCLIB. This is off until you turn it on, and sends only the song's title, artist, album and length. See the <a href="privacy.html">privacy policy</a>.</p></li>
+        </ul>
+      </section>
+
+      <div class="pair">
+        <section aria-labelledby="get">
+          <h2 id="get">Get it</h2>
+          <p>FinMusic is not on the App Store yet. <span class="muted">[Placeholder: App Store link once published.]</span></p>
+        </section>
+        <section aria-labelledby="questions">
+          <h2 id="questions">Questions</h2>
+          <p>See the <a href="support.html">support page</a>, or write to <span class="muted">[project contact placeholder]</span>.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>© 2026 [developer name placeholder]. FinMusic is independent and not affiliated with the Jellyfin project. Jellyfin is a trademark of its respective owners.</p>
+      <p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a> · <a href="support.html">Support</a></p>
+    </div>
+  </footer>
+</body>
+</html>

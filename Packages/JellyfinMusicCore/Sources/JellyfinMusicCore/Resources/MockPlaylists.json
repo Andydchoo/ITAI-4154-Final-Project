@@ -1,0 +1,27 @@
+{
+  "Items": [
+    {
+      "Id": "cb187935bc8d5278b5e347b0e67e9ac8",
+      "Name": "Night Drive",
+      "Type": "Playlist",
+      "ChildCount": 6,
+      "MediaType": "Audio"
+    },
+    {
+      "Id": "a26f3adc098d51dea01b0ddfb7deddfe",
+      "Name": "Focus",
+      "Type": "Playlist",
+      "ChildCount": 4,
+      "MediaType": "Audio"
+    },
+    {
+      "Id": "806cdc09f87057a2bd84b2e0a4302511",
+      "Name": "Sunday Morning",
+      "Type": "Playlist",
+      "ChildCount": 5,
+      "MediaType": "Audio"
+    }
+  ],
+  "TotalRecordCount": 3,
+  "StartIndex": 0
+}

@@ -1,0 +1,12 @@
+{
+  "appleValidFrames": null,
+  "audioStart": 0,
+  "channels": 2,
+  "fileLength": 64900,
+  "frames": 174,
+  "kind": "adts",
+  "priming": 0,
+  "sampleRate": 44100,
+  "sourceSamples": 176400,
+  "totalSamples": 178176
+}

@@ -1,0 +1,273 @@
+/* FinMusic website: one shared stylesheet. System fonts only, no scripts, no external requests.
+   The colours come from the app icon (Design/AppIcon/README.md, Palette) and FinMusic's accent purple.
+   Sizes are in rem so the pages follow the reader's text size. */
+
+:root {
+  color-scheme: light dark;
+
+  --bg: #f7f6fc;
+  --panel: #ffffff;
+  --text: #1b1a26;
+  --muted: #5a586c;
+  --rule: #e1deee;
+  --accent: #7033a8;            /* FinMusic AccentColor, light */
+  --focus: #7033a8;
+
+  --sky-0: #b9a4f8;             /* the icon's background gradient, top to bottom */
+  --sky-1: #8fa9f6;
+  --sky-2: #66b8f4;
+  --on-sky: #1b1638;            /* the icon's dark eye colour: text on the gradient */
+  --tint-0: rgba(185, 164, 248, 0.28);
+  --tint-1: rgba(102, 184, 244, 0.28);
+  --bezel: #14121f;
+
+  --pad: clamp(1rem, 4vw, 2rem);
+  --wide: 74rem;
+  --read: 44rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f0e18;
+    --panel: #1a1927;
+    --text: #f2f1f8;
+    --muted: #a8a6bc;
+    --rule: #2d2b43;
+    --accent: #b880e6;          /* FinMusic AccentColor, dark */
+    --focus: #d9bbf6;
+
+    --sky-0: #322973;           /* a deep cut of the same gradient, for light text */
+    --sky-1: #283b80;
+    --sky-2: #1b5285;
+    --on-sky: #f4f2fb;
+    --tint-0: rgba(185, 164, 248, 0.14);
+    --tint-1: rgba(102, 184, 244, 0.14);
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 1.0625rem/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+h1, h2, h3, p, ul, figure { margin: 0; }
+ul { padding: 0; list-style: none; }
+img { display: block; max-width: 100%; height: auto; }
+
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 4px; }
+
+h2 { font-size: clamp(1.5rem, 3vw, 1.9rem); line-height: 1.15; letter-spacing: -0.015em; }
+h3 { font-size: 1.2rem; line-height: 1.25; }
+
+.wrap { max-width: var(--wide); margin-inline: auto; padding-inline: var(--pad); }
+.small { font-size: 0.9rem; color: var(--muted); }
+.muted { color: var(--muted); }
+
+/* Kept for screen readers, not shown. */
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* ---------- Header: the navigation and, on the landing page, the introduction ---------- */
+
+.site-header { background: linear-gradient(180deg, var(--sky-0), var(--sky-1)); color: var(--on-sky); }
+.site-header .wrap { padding-block: 0.75rem clamp(1.25rem, 3vw, 2rem); }
+.site-header :focus-visible, .showcase :focus-visible { outline-color: currentColor; }
+
+.nav { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.5rem; }
+.nav a { color: inherit; text-decoration: none; display: inline-flex; align-items: center; min-height: 2.75rem; }
+.nav a:hover, .nav a[aria-current="page"]:not(.brand) { text-decoration: underline; }
+.nav .brand { font-weight: 700; font-size: 1.125rem; gap: 0.6rem; margin-right: auto; }
+.nav .brand img { width: 2rem; height: 2rem; border-radius: 0.5rem; }
+/* Very narrow screens: the name takes the first row, so no single link is left alone on a second one. */
+@media (max-width: 22.5rem) { .nav .brand { flex-basis: 100%; } }
+
+.intro { text-align: center; max-width: 46rem; margin: clamp(2rem, 6vw, 4rem) auto 0; }
+.intro .icon { width: clamp(5rem, 12vw, 7rem); margin-inline: auto; border-radius: 22.37%; box-shadow: 0 1rem 2.5rem rgba(27, 22, 56, 0.3); }
+.intro h1 { font-size: clamp(2.75rem, 8vw, 4.75rem); line-height: 1; letter-spacing: -0.03em; margin-top: 1.25rem; }
+.intro .tag { font-size: clamp(1.3rem, 3.2vw, 1.8rem); font-weight: 600; margin-top: 0.6rem; }
+.intro .lead { font-size: clamp(1.05rem, 2vw, 1.2rem); margin-top: 1.25rem; }
+
+/* ---------- Landing page: the screenshots, continuing the header's gradient ---------- */
+
+.showcase {
+  background: linear-gradient(180deg, var(--sky-1), var(--sky-2));
+  color: var(--on-sky);
+  border-radius: 0 0 clamp(1.5rem, 4vw, 3rem) clamp(1.5rem, 4vw, 3rem);
+  padding-block: clamp(1.25rem, 3vw, 2rem) clamp(2rem, 5vw, 3.5rem);
+}
+
+.phones { display: grid; gap: clamp(0.75rem, 2vw, 1.5rem); align-items: start; }
+
+/* A plain device frame drawn in CSS: a dark bezel with a hairline highlight. */
+.phone { display: block; background: var(--bezel); padding: 0.4rem; border-radius: 2.1rem; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.16), 0 1.75rem 3rem -1rem rgba(27, 22, 56, 0.55); }
+.phone img { width: 100%; border-radius: 1.7rem; }
+.phones figcaption { text-align: center; font-size: 0.9rem; font-weight: 600; margin-top: 0.8rem; }
+.showcase .note { text-align: center; font-size: 0.9rem; margin-top: 1.75rem; }
+
+/* One hidden radio button per screenshot. On narrow screens it decides which screenshot is in
+   front: a tap on a screenshot (its label) or the arrow keys change it. No script is involved. */
+.pick { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+
+/* Wide screens: five side by side, Now Playing in the middle, the others stepping down to each side. */
+@media (min-width: 60.0625rem) {
+  .pick { display: none; }
+  .phones { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .phones figure:nth-of-type(1) { order: 3; }
+  .phones figure:nth-of-type(2) { order: 2; margin-top: 2.25rem; }
+  .phones figure:nth-of-type(3) { order: 4; margin-top: 2.25rem; }
+  .phones figure:nth-of-type(4) { order: 1; margin-top: 4.5rem; }
+  .phones figure:nth-of-type(5) { order: 5; margin-top: 4.5rem; }
+}
+
+/* Narrower screens: a deck. The five overlap in one row, in the same order as on a wide screen,
+   with Now Playing in front. The chosen one comes to the front at full size and shows its caption.
+   Nothing scrolls sideways. */
+@media (max-width: 60rem) {
+  .phones { display: flex; justify-content: center; align-items: flex-start; gap: 0; position: relative; max-width: 34rem; margin-inline: auto; padding-bottom: 2.6rem; }
+  .phones figure { flex: none; width: 46%; margin-left: -32.5%; z-index: 1; }
+  .phones figure:nth-of-type(1) { order: 3; z-index: 3; }
+  .phones figure:nth-of-type(2) { order: 2; z-index: 2; }
+  .phones figure:nth-of-type(3) { order: 4; z-index: 2; }
+  .phones figure:nth-of-type(4) { order: 1; margin-left: 0; }
+  .phones figure:nth-of-type(5) { order: 5; }
+  .phones .phone { cursor: pointer; transform: scale(0.86); transform-origin: 50% 60%; }
+  .phones figcaption { display: none; position: absolute; left: 0; right: 0; bottom: 0; margin: 0; }
+
+  #shot-1:checked ~ figure:nth-of-type(1),
+  #shot-2:checked ~ figure:nth-of-type(2),
+  #shot-3:checked ~ figure:nth-of-type(3),
+  #shot-4:checked ~ figure:nth-of-type(4),
+  #shot-5:checked ~ figure:nth-of-type(5) { z-index: 6; }
+  #shot-1:checked ~ figure:nth-of-type(1) .phone,
+  #shot-2:checked ~ figure:nth-of-type(2) .phone,
+  #shot-3:checked ~ figure:nth-of-type(3) .phone,
+  #shot-4:checked ~ figure:nth-of-type(4) .phone,
+  #shot-5:checked ~ figure:nth-of-type(5) .phone { transform: none; cursor: default; }
+  #shot-1:checked ~ figure:nth-of-type(1) figcaption,
+  #shot-2:checked ~ figure:nth-of-type(2) figcaption,
+  #shot-3:checked ~ figure:nth-of-type(3) figcaption,
+  #shot-4:checked ~ figure:nth-of-type(4) figcaption,
+  #shot-5:checked ~ figure:nth-of-type(5) figcaption { display: block; }
+  #shot-1:focus-visible ~ figure:nth-of-type(1) .phone,
+  #shot-2:focus-visible ~ figure:nth-of-type(2) .phone,
+  #shot-3:focus-visible ~ figure:nth-of-type(3) .phone,
+  #shot-4:focus-visible ~ figure:nth-of-type(4) .phone,
+  #shot-5:focus-visible ~ figure:nth-of-type(5) .phone { outline: 3px solid currentColor; outline-offset: 3px; }
+}
+
+/* Between phone and wide: the same deck, spread further apart. */
+@media (min-width: 40rem) and (max-width: 60rem) {
+  .phones { max-width: 46rem; }
+  .phones figure { width: 32%; margin-left: -15%; }
+}
+
+@media (max-width: 60rem) and (prefers-reduced-motion: no-preference) {
+  .phones .phone { transition: transform 0.18s ease; }
+}
+
+/* ---------- Landing page: the rest ---------- */
+
+.notice {
+  background: var(--panel);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--accent);
+  border-radius: 0.75rem;
+  padding: 1rem 1.2rem;
+}
+
+.home .notice { max-width: 46rem; margin: clamp(2rem, 5vw, 3rem) auto 0; }
+.home section { margin-top: clamp(3rem, 7vw, 5rem); }
+.home .pair section { margin-top: 0; }
+/* The screenshot area overlaps the header by one pixel, so no hairline of the page shows between
+   the two halves of the gradient at fractional zoom levels. */
+.home .showcase { margin-top: -1px; }
+
+.features { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(2rem, 5vw, 4rem); margin-top: 1.25rem; }
+.features li { padding: 1.4rem 0 1.5rem; border-top: 1px solid var(--rule); }
+.features h3 { margin-bottom: 0.4rem; }
+
+.pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1.5rem, 4vw, 3rem);
+  margin-top: clamp(3rem, 7vw, 5rem);
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+  border-radius: 1.5rem;
+  background: linear-gradient(135deg, var(--tint-0), var(--tint-1));
+}
+.pair h2 { font-size: 1.35rem; margin-bottom: 0.5rem; }
+
+@media (max-width: 44rem) {
+  .features, .pair { grid-template-columns: 1fr; }
+}
+
+/* ---------- Footer ---------- */
+
+footer { border-top: 1px solid var(--rule); margin-top: clamp(3rem, 7vw, 5rem); }
+footer .wrap { padding-block: 1.5rem 2.5rem; font-size: 0.9rem; color: var(--muted); }
+footer p + p { margin-top: 0.35rem; }
+
+/* ---------- Text pages (privacy, support, terms) ---------- */
+
+/* The header ends in the same rounded corners as the landing page's screenshot area. */
+.page .site-header { border-radius: 0 0 clamp(1.5rem, 4vw, 3rem) clamp(1.5rem, 4vw, 3rem); }
+.page .site-header .wrap { padding-bottom: clamp(1.75rem, 4vw, 2.75rem); }
+
+/* The title sits on the reading column, so it lines up with the text below it. */
+.page-title { max-width: var(--read); margin: clamp(1.5rem, 5vw, 3rem) auto 0; }
+.page-title h1 { font-size: clamp(2.2rem, 6vw, 3.25rem); line-height: 1.05; letter-spacing: -0.025em; }
+.page-title p { margin-top: 0.6rem; }
+
+.prose { max-width: calc(var(--read) + 2 * var(--pad)); margin-inline: auto; padding: clamp(1.75rem, 4vw, 2.75rem) var(--pad) 0; line-height: 1.6; }
+.prose :is(p, ul) { margin-bottom: 1rem; }
+.prose .lead { font-size: 1.2rem; line-height: 1.5; }
+
+/* Each section starts with a hairline, so a long page can be scanned by its headings. */
+.prose h2 { font-size: 1.45rem; margin: 2.25rem 0 0.75rem; padding-top: 1.75rem; border-top: 1px solid var(--rule); }
+.prose > h2:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+
+.prose ul { list-style: disc; padding-left: 1.3rem; }
+.prose li { margin: 0.4rem 0; }
+.prose li::marker { color: var(--accent); }
+.prose code { font: 0.92em ui-monospace, SFMono-Regular, Menlo, monospace; overflow-wrap: anywhere; }
+
+/* Support: one box per question. Only the question shows; clicking it opens the answer.
+   This is the browser's own <details> element, so it needs no script and works with the keyboard. */
+.faq { margin-bottom: 1rem; }
+.qa { background: var(--panel); border: 1px solid var(--rule); border-radius: 0.9rem; margin-top: 0.75rem; }
+.qa summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 2.75rem;
+  padding: 0.9rem 1.2rem;
+  border-radius: 0.9rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 1.3;
+  cursor: pointer;
+  list-style: none;
+}
+.qa summary::-webkit-details-marker { display: none; }
+/* The arrow: points down when closed, up when open. */
+.qa summary::after {
+  content: "";
+  flex: none;
+  width: 0.6rem;
+  height: 0.6rem;
+  margin: -0.3rem 0.2rem 0 0;
+  border-right: 2px solid var(--accent);
+  border-bottom: 2px solid var(--accent);
+  transform: rotate(45deg);
+}
+.qa[open] summary::after { margin-top: 0.3rem; transform: rotate(225deg); }
+.qa summary:focus-visible { outline-offset: -3px; }
+.qa p { margin: 0; padding: 0 1.2rem 1.1rem; }

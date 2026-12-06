@@ -1,0 +1,800 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 110;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A103CC4A3089417E0065C837 /* JellyfinMusicCore in Frameworks */ = {isa = PBXBuildFile; productRef = A103CC493089417E0065C837 /* JellyfinMusicCore */; };
+		A133E45A308FA9D7002349E5 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A133E459308FA9D7002349E5 /* WidgetKit.framework */; };
+		A133E45C308FA9D7002349E5 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A133E45B308FA9D7002349E5 /* SwiftUI.framework */; };
+		A133E46B308FA9D8002349E5 /* FinMusicWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = A133E457308FA9D7002349E5 /* FinMusicWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		A133E472308FAAF2002349E5 /* JellyfinMusicShared in Frameworks */ = {isa = PBXBuildFile; productRef = A133E471308FAAF2002349E5 /* JellyfinMusicShared */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A133E469308FA9D8002349E5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A171F08630893FCE00768EFA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A133E456308FA9D7002349E5;
+			remoteInfo = FinMusicWidgetExtension;
+		};
+		A171F09C30893FD000768EFA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A171F08630893FCE00768EFA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A171F08D30893FCE00768EFA;
+			remoteInfo = FinMusic;
+		};
+		A171F0A630893FD000768EFA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A171F08630893FCE00768EFA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A171F08D30893FCE00768EFA;
+			remoteInfo = FinMusic;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		A133E46C308FA9D8002349E5 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			dstPath = "";
+			dstSubfolder = PlugIns;
+			files = (
+				A133E46B308FA9D8002349E5 /* FinMusicWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		A103CC4B308941BB0065C837 /* Shared.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = Shared.xcconfig; path = Config/Shared.xcconfig; sourceTree = "<group>"; };
+		A133E457308FA9D7002349E5 /* FinMusicWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = FinMusicWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		A133E459308FA9D7002349E5 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		A133E45B308FA9D7002349E5 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		A133E474308FABB3002349E5 /* FinMusicWidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = FinMusicWidgetExtension.entitlements; sourceTree = "<group>"; };
+		A171F08E30893FCE00768EFA /* FinMusic.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FinMusic.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A171F09B30893FD000768EFA /* FinMusicTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FinMusicTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A171F0A530893FD000768EFA /* FinMusicUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FinMusicUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		A133E46F308FA9D8002349E5 /* Exceptions for "FinMusicWidget" folder in "FinMusicWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = A133E456308FA9D7002349E5 /* FinMusicWidgetExtension */;
+		};
+		A133E476308FAC2B002349E5 /* Exceptions for "FinMusic" folder in "FinMusicWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Intents/TogglePlaybackIntent.swift,
+			);
+			target = A133E456308FA9D7002349E5 /* FinMusicWidgetExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		A133E45D308FA9D7002349E5 /* FinMusicWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				A133E46F308FA9D8002349E5 /* Exceptions for "FinMusicWidget" folder in "FinMusicWidgetExtension" target */,
+			);
+			path = FinMusicWidget;
+			sourceTree = "<group>";
+		};
+		A171F09030893FCE00768EFA /* FinMusic */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				A133E476308FAC2B002349E5 /* Exceptions for "FinMusic" folder in "FinMusicWidgetExtension" target */,
+			);
+			path = FinMusic;
+			sourceTree = "<group>";
+		};
+		A171F09E30893FD000768EFA /* FinMusicTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FinMusicTests;
+			sourceTree = "<group>";
+		};
+		A171F0A830893FD000768EFA /* FinMusicUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FinMusicUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A133E454308FA9D7002349E5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+				A133E45C308FA9D7002349E5 /* SwiftUI.framework in Frameworks */,
+				A133E45A308FA9D7002349E5 /* WidgetKit.framework in Frameworks */,
+				A133E472308FAAF2002349E5 /* JellyfinMusicShared in Frameworks */,
+			);
+		};
+		A171F08B30893FCE00768EFA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+				A103CC4A3089417E0065C837 /* JellyfinMusicCore in Frameworks */,
+			);
+		};
+		A171F09830893FD000768EFA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		A171F0A230893FD000768EFA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A133E458308FA9D7002349E5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				A133E459308FA9D7002349E5 /* WidgetKit.framework */,
+				A133E45B308FA9D7002349E5 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		A171F08530893FCE00768EFA = {
+			isa = PBXGroup;
+			children = (
+				A133E474308FABB3002349E5 /* FinMusicWidgetExtension.entitlements */,
+				A103CC4B308941BB0065C837 /* Shared.xcconfig */,
+				A171F09030893FCE00768EFA /* FinMusic */,
+				A171F09E30893FD000768EFA /* FinMusicTests */,
+				A171F0A830893FD000768EFA /* FinMusicUITests */,
+				A133E45D308FA9D7002349E5 /* FinMusicWidget */,
+				A133E458308FA9D7002349E5 /* Frameworks */,
+				A171F08F30893FCE00768EFA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A171F08F30893FCE00768EFA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A171F08E30893FCE00768EFA /* FinMusic.app */,
+				A171F09B30893FD000768EFA /* FinMusicTests.xctest */,
+				A171F0A530893FD000768EFA /* FinMusicUITests.xctest */,
+				A133E457308FA9D7002349E5 /* FinMusicWidgetExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A133E456308FA9D7002349E5 /* FinMusicWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A133E470308FA9D8002349E5 /* Build configuration list for PBXNativeTarget "FinMusicWidgetExtension" */;
+			buildPhases = (
+				A133E453308FA9D7002349E5 /* Sources */,
+				A133E454308FA9D7002349E5 /* Frameworks */,
+				A133E455308FA9D7002349E5 /* Resources */,
+			);
+			buildRules = (
+			);
+			fileSystemSynchronizedGroups = (
+				A133E45D308FA9D7002349E5 /* FinMusicWidget */,
+			);
+			name = FinMusicWidgetExtension;
+			packageProductDependencies = (
+				A133E471308FAAF2002349E5 /* JellyfinMusicShared */,
+			);
+			productName = FinMusicWidgetExtension;
+			productReference = A133E457308FA9D7002349E5 /* FinMusicWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		A171F08D30893FCE00768EFA /* FinMusic */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A171F0AD30893FD000768EFA /* Build configuration list for PBXNativeTarget "FinMusic" */;
+			buildPhases = (
+				A171F08A30893FCE00768EFA /* Sources */,
+				A171F08B30893FCE00768EFA /* Frameworks */,
+				A171F08C30893FCE00768EFA /* Resources */,
+				A133E46C308FA9D8002349E5 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A133E46A308FA9D8002349E5 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A171F09030893FCE00768EFA /* FinMusic */,
+			);
+			name = FinMusic;
+			packageProductDependencies = (
+				A103CC493089417E0065C837 /* JellyfinMusicCore */,
+			);
+			productName = FinMusic;
+			productReference = A171F08E30893FCE00768EFA /* FinMusic.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A171F09A30893FD000768EFA /* FinMusicTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A171F0B030893FD000768EFA /* Build configuration list for PBXNativeTarget "FinMusicTests" */;
+			buildPhases = (
+				A171F09730893FD000768EFA /* Sources */,
+				A171F09830893FD000768EFA /* Frameworks */,
+				A171F09930893FD000768EFA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A171F09D30893FD000768EFA /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A171F09E30893FD000768EFA /* FinMusicTests */,
+			);
+			name = FinMusicTests;
+			productName = FinMusicTests;
+			productReference = A171F09B30893FD000768EFA /* FinMusicTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		A171F0A430893FD000768EFA /* FinMusicUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A171F0B330893FD000768EFA /* Build configuration list for PBXNativeTarget "FinMusicUITests" */;
+			buildPhases = (
+				A171F0A130893FD000768EFA /* Sources */,
+				A171F0A230893FD000768EFA /* Frameworks */,
+				A171F0A330893FD000768EFA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A171F0A730893FD000768EFA /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A171F0A830893FD000768EFA /* FinMusicUITests */,
+			);
+			name = FinMusicUITests;
+			productName = FinMusicUITests;
+			productReference = A171F0A530893FD000768EFA /* FinMusicUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A171F08630893FCE00768EFA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2710;
+				LastUpgradeCheck = 2710;
+				TargetAttributes = {
+					A133E456308FA9D7002349E5 = {
+						CreatedOnToolsVersion = 27.1;
+					};
+					A171F08D30893FCE00768EFA = {
+						CreatedOnToolsVersion = 27.1;
+					};
+					A171F09A30893FD000768EFA = {
+						CreatedOnToolsVersion = 27.1;
+						TestTargetID = A171F08D30893FCE00768EFA;
+					};
+					A171F0A430893FD000768EFA = {
+						CreatedOnToolsVersion = 27.1;
+						TestTargetID = A171F08D30893FCE00768EFA;
+					};
+				};
+			};
+			buildConfigurationList = A171F08930893FCE00768EFA /* Build configuration list for PBXProject "FinMusic" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A171F08530893FCE00768EFA;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A103CC483089417E0065C837 /* XCLocalSwiftPackageReference "Packages/JellyfinMusicCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A171F08F30893FCE00768EFA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A171F08D30893FCE00768EFA /* FinMusic */,
+				A171F09A30893FD000768EFA /* FinMusicTests */,
+				A171F0A430893FD000768EFA /* FinMusicUITests */,
+				A133E456308FA9D7002349E5 /* FinMusicWidgetExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A133E455308FA9D7002349E5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		A171F08C30893FCE00768EFA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		A171F09930893FD000768EFA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		A171F0A330893FD000768EFA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A133E453308FA9D7002349E5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		A171F08A30893FCE00768EFA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		A171F09730893FD000768EFA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		A171F0A130893FD000768EFA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A133E46A308FA9D8002349E5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A133E456308FA9D7002349E5 /* FinMusicWidgetExtension */;
+			targetProxy = A133E469308FA9D8002349E5 /* PBXContainerItemProxy */;
+		};
+		A171F09D30893FD000768EFA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A171F08D30893FCE00768EFA /* FinMusic */;
+			targetProxy = A171F09C30893FD000768EFA /* PBXContainerItemProxy */;
+		};
+		A171F0A730893FD000768EFA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A171F08D30893FCE00768EFA /* FinMusic */;
+			targetProxy = A171F0A630893FD000768EFA /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A133E46D308FA9D8002349E5 /* Debug configuration for PBXNativeTarget "FinMusicWidgetExtension" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = FinMusicWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FinMusicWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = FinMusicWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.AC.FinMusic.FinMusicWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A133E46E308FA9D8002349E5 /* Release configuration for PBXNativeTarget "FinMusicWidgetExtension" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = FinMusicWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FinMusicWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = FinMusicWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.AC.FinMusic.FinMusicWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		A171F0AB30893FD000768EFA /* Debug configuration for PBXProject "FinMusic" */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A103CC4B308941BB0065C837 /* Shared.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A171F0AC30893FD000768EFA /* Release configuration for PBXProject "FinMusic" */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A103CC4B308941BB0065C837 /* Shared.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A171F0AE30893FD000768EFA /* Debug configuration for PBXNativeTarget "FinMusic" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = FinMusic/FinMusic.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/FinMusic-Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.AC.FinMusic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A171F0AF30893FD000768EFA /* Release configuration for PBXNativeTarget "FinMusic" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = FinMusic/FinMusic.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/FinMusic-Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.AC.FinMusic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		A171F0B130893FD000768EFA /* Debug configuration for PBXNativeTarget "FinMusicTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.AC.FinMusicTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FinMusic.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FinMusic";
+			};
+			name = Debug;
+		};
+		A171F0B230893FD000768EFA /* Release configuration for PBXNativeTarget "FinMusicTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.AC.FinMusicTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FinMusic.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FinMusic";
+			};
+			name = Release;
+		};
+		A171F0B430893FD000768EFA /* Debug configuration for PBXNativeTarget "FinMusicUITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.AC.FinMusicUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = FinMusic;
+			};
+			name = Debug;
+		};
+		A171F0B530893FD000768EFA /* Release configuration for PBXNativeTarget "FinMusicUITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.AC.FinMusicUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = FinMusic;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A133E470308FA9D8002349E5 /* Build configuration list for PBXNativeTarget "FinMusicWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A133E46D308FA9D8002349E5 /* Debug configuration for PBXNativeTarget "FinMusicWidgetExtension" */,
+				A133E46E308FA9D8002349E5 /* Release configuration for PBXNativeTarget "FinMusicWidgetExtension" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		A171F08930893FCE00768EFA /* Build configuration list for PBXProject "FinMusic" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A171F0AB30893FD000768EFA /* Debug configuration for PBXProject "FinMusic" */,
+				A171F0AC30893FD000768EFA /* Release configuration for PBXProject "FinMusic" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		A171F0AD30893FD000768EFA /* Build configuration list for PBXNativeTarget "FinMusic" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A171F0AE30893FD000768EFA /* Debug configuration for PBXNativeTarget "FinMusic" */,
+				A171F0AF30893FD000768EFA /* Release configuration for PBXNativeTarget "FinMusic" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		A171F0B030893FD000768EFA /* Build configuration list for PBXNativeTarget "FinMusicTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A171F0B130893FD000768EFA /* Debug configuration for PBXNativeTarget "FinMusicTests" */,
+				A171F0B230893FD000768EFA /* Release configuration for PBXNativeTarget "FinMusicTests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		A171F0B330893FD000768EFA /* Build configuration list for PBXNativeTarget "FinMusicUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A171F0B430893FD000768EFA /* Debug configuration for PBXNativeTarget "FinMusicUITests" */,
+				A171F0B530893FD000768EFA /* Release configuration for PBXNativeTarget "FinMusicUITests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		A103CC483089417E0065C837 /* XCLocalSwiftPackageReference "Packages/JellyfinMusicCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/JellyfinMusicCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A103CC493089417E0065C837 /* JellyfinMusicCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = JellyfinMusicCore;
+		};
+		A133E471308FAAF2002349E5 /* JellyfinMusicShared */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A103CC483089417E0065C837 /* XCLocalSwiftPackageReference "Packages/JellyfinMusicCore" */;
+			productName = JellyfinMusicShared;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = A171F08630893FCE00768EFA /* Project object */;
+	validationLevel = 1;
+}

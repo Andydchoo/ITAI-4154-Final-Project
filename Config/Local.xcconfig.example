@@ -1,0 +1,10 @@
+// Copy to Config/Local.xcconfig (gitignored) and fill in your own value.
+// Never commit the copy.
+
+// Your Apple developer Team ID (Xcode › Settings › Accounts › your team, or the
+// DEVELOPMENT_TEAM value Xcode shows under Signing & Capabilities).
+DEVELOPMENT_TEAM = ABCDE12345
+
+// Optional (Phase 07): your email or homepage, sent to LRCLIB with every lyrics lookup, which
+// LRCLIB requires to identify the app. Leave it out to keep the lyrics provider unavailable.
+// FINMUSIC_PROVIDER_CONTACT = you@example.com

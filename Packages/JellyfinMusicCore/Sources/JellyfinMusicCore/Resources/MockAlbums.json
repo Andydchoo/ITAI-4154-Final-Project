@@ -1,0 +1,196 @@
+{
+  "Items": [
+    {
+      "Id": "243160483b88514c907906f227aedf50",
+      "Name": "Low Tide Signals",
+      "Type": "MusicAlbum",
+      "AlbumArtist": "Aurora Field",
+      "Artists": [
+        "Aurora Field"
+      ],
+      "ProductionYear": 2019,
+      "ChildCount": 4,
+      "DateCreated": "2024-11-02T18:04:11.1234567Z",
+      "AlbumArtists": [
+        {
+          "Name": "Aurora Field",
+          "Id": "0f306080b22d51e3b46eef17913d50b4"
+        }
+      ],
+      "GenreItems": [
+        {
+          "Name": "Ambient",
+          "Id": "7fbf0feacadca368eb5c9ef1ceb3607a"
+        },
+        {
+          "Name": "Electronic",
+          "Id": "ac17761e8eb200db78083de424737ae3"
+        }
+      ],
+      "Genres": [
+        "Ambient",
+        "Electronic"
+      ],
+      "ImageTags": {
+        "Primary": "2a943129b11072a331e2f27e0e2b7fe1"
+      }
+    },
+    {
+      "Id": "d05406daf13957eeb64484a63e91a8d0",
+      "Name": "Paper Satellites",
+      "Type": "MusicAlbum",
+      "AlbumArtist": "Aurora Field",
+      "Artists": [
+        "Aurora Field"
+      ],
+      "ProductionYear": 2022,
+      "ChildCount": 3,
+      "DateCreated": "2025-03-14T09:30:00.0000000Z",
+      "AlbumArtists": [
+        {
+          "Name": "Aurora Field",
+          "Id": "0f306080b22d51e3b46eef17913d50b4"
+        }
+      ],
+      "GenreItems": [
+        {
+          "Name": "Electronic",
+          "Id": "ac17761e8eb200db78083de424737ae3"
+        }
+      ],
+      "Genres": [
+        "Electronic"
+      ],
+      "ImageTags": {
+        "Primary": "604f09491006f37c48c8835ba89266d7"
+      }
+    },
+    {
+      "Id": "1cf1136e8eee5ad591cdae03b3216560",
+      "Name": "Lamplight Sessions",
+      "Type": "MusicAlbum",
+      "AlbumArtist": "The Copper Lanterns",
+      "Artists": [
+        "The Copper Lanterns"
+      ],
+      "ProductionYear": 2017,
+      "ChildCount": 4,
+      "DateCreated": "2024-06-21T21:15:42.5Z",
+      "AlbumArtists": [
+        {
+          "Name": "The Copper Lanterns",
+          "Id": "504b93ff2e2858e7b3ae43e27270146a"
+        }
+      ],
+      "GenreItems": [
+        {
+          "Name": "Folk",
+          "Id": "7941c9e5d94ef3324d5653f6777f7f44"
+        }
+      ],
+      "Genres": [
+        "Folk"
+      ],
+      "ImageTags": {
+        "Primary": "e37f511b734698e918e9001603205bc6"
+      }
+    },
+    {
+      "Id": "36420c4bc9f958a1842e6c61949ec70b",
+      "Name": "Salt & Saffron",
+      "Type": "MusicAlbum",
+      "AlbumArtist": "Mira Solano",
+      "Artists": [
+        "Mira Solano"
+      ],
+      "ProductionYear": 2023,
+      "ChildCount": 3,
+      "DateCreated": "2025-08-30T07:00:00Z",
+      "AlbumArtists": [
+        {
+          "Name": "Mira Solano",
+          "Id": "00d0c0d116d45cd286b4200955a264cf"
+        }
+      ],
+      "GenreItems": [
+        {
+          "Name": "Folk",
+          "Id": "7941c9e5d94ef3324d5653f6777f7f44"
+        },
+        {
+          "Name": "Jazz",
+          "Id": "8b84fe18adabfb384d783dde38fab786"
+        }
+      ],
+      "Genres": [
+        "Folk",
+        "Jazz"
+      ],
+      "ImageTags": {
+        "Primary": "14fc1d01c70d5b03c1b4e22cfc80d766"
+      }
+    },
+    {
+      "Id": "2b403751125b5295ac122c4ebf816c0c",
+      "Name": "Coordinates",
+      "Type": "MusicAlbum",
+      "AlbumArtist": "Northbound Echo",
+      "Artists": [
+        "Northbound Echo"
+      ],
+      "ProductionYear": 2020,
+      "ChildCount": 4,
+      "DateCreated": "2025-01-09T12:12:12.1200000Z",
+      "AlbumArtists": [
+        {
+          "Name": "Northbound Echo",
+          "Id": "2f70da168c1257d391fcabb6a8c788cb"
+        }
+      ],
+      "GenreItems": [
+        {
+          "Name": "Electronic",
+          "Id": "ac17761e8eb200db78083de424737ae3"
+        }
+      ],
+      "Genres": [
+        "Electronic"
+      ],
+      "ImageTags": {
+        "Primary": "88727249207353cae76422beb95084e6"
+      }
+    },
+    {
+      "Id": "0152de047a9e54609fb1e8b0966a18d0",
+      "Name": "Maps Without Borders",
+      "Type": "MusicAlbum",
+      "AlbumArtist": "Velvet Cartography",
+      "Artists": [
+        "Velvet Cartography"
+      ],
+      "ProductionYear": 2021,
+      "ChildCount": 3,
+      "DateCreated": "2025-09-28T16:45:00.0000000Z",
+      "AlbumArtists": [
+        {
+          "Name": "Velvet Cartography",
+          "Id": "9e78f71a565b516091804a4ca69d14cb"
+        }
+      ],
+      "GenreItems": [
+        {
+          "Name": "Ambient",
+          "Id": "7fbf0feacadca368eb5c9ef1ceb3607a"
+        }
+      ],
+      "Genres": [
+        "Ambient"
+      ],
+      "ImageTags": {
+        "Primary": "061c409f3fa3754f074e545cc34bb1c2"
+      }
+    }
+  ],
+  "TotalRecordCount": 6,
+  "StartIndex": 0
+}

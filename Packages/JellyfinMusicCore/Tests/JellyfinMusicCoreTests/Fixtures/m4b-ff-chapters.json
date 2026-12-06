@@ -1,0 +1,17 @@
+{
+  "applePriming": 1024,
+  "appleValidFrames": 132300,
+  "bits": 16,
+  "boxes": [
+    "ftyp",
+    "moov",
+    "free",
+    "mdat"
+  ],
+  "channels": 2,
+  "container": "m4b",
+  "fileLength": 38239,
+  "moovAtEnd": false,
+  "sampleRate": 44100,
+  "sourceSamples": 132300
+}

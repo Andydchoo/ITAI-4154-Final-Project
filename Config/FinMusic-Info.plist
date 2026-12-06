@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Partial Info.plist for the FinMusic app target (Build Settings › Info.plist File).
+  Xcode merges it with the generated Info.plist (GENERATE_INFOPLIST_FILE = YES).
+  It lives outside the synchronized FinMusic/ folder so it isn't copied as a resource.
+
+  ATS: NSAllowsLocalNetworking is the only exception. Never add NSAllowsArbitraryLoads
+  or NSAllowsArbitraryLoadsForMedia. See docs/ARCHITECTURE.md for measured coverage.
+-->
+<plist version="1.0">
+<dict>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsLocalNetworking</key>
+		<true/>
+	</dict>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>FinMusic connects to your Jellyfin server on your local network.</string>
+	<!-- Phase 04: keep playing music in the background and on the Lock Screen. This is
+	     the key Xcode's Signing & Capabilities › Background Modes › Audio writes; it needs
+	     no entitlement. -->
+	<!-- Phase 07: the contact LRCLIB requires in the User-Agent (build setting
+	     FINMUSIC_PROVIDER_CONTACT, set in the gitignored Config/Local.xcconfig). Empty: no
+	     lyrics provider is offered. -->
+	<key>FinMusicProviderContact</key>
+	<string>$(FINMUSIC_PROVIDER_CONTACT)</string>
+	<!-- Phase 17: Settings › About rows (privacy policy, Terms of Use, support page, support
+	     email), from the build settings in Config/Shared.xcconfig. Empty: the row is hidden. -->
+	<key>FinMusicPrivacyPolicyURL</key>
+	<string>$(FINMUSIC_PRIVACY_POLICY_URL)</string>
+	<key>FinMusicTermsURL</key>
+	<string>$(FINMUSIC_TERMS_URL)</string>
+	<key>FinMusicSupportURL</key>
+	<string>$(FINMUSIC_SUPPORT_URL)</string>
+	<key>FinMusicSupportEmail</key>
+	<string>$(FINMUSIC_SUPPORT_EMAIL)</string>
+	<!-- Phase 08: finmusic:// links from the widgets (Now Playing, playlists, favorites,
+	     an album). Any app could open them, so they only navigate (see DeepLink). -->
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>finmusic</string>
+			</array>
+		</dict>
+	</array>
+	<!-- Phase 17: FinMusic uses only encryption built into iOS (HTTPS through URLSession,
+	     the Keychain, SHA256 for identifiers), which Apple describes as exempt. Apple's
+	     documentation asks for this key in the app's Info.plist and doesn't mention
+	     extensions, so the widget's Info.plist doesn't carry it. -->
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>audio</string>
+	</array>
+</dict>
+</plist>

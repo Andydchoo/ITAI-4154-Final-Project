@@ -1,0 +1,32 @@
+{
+  "Items": [
+    {
+      "Id": "0f306080b22d51e3b46eef17913d50b4",
+      "Name": "Aurora Field",
+      "Type": "MusicArtist"
+    },
+    {
+      "Id": "504b93ff2e2858e7b3ae43e27270146a",
+      "Name": "The Copper Lanterns",
+      "Type": "MusicArtist",
+      "SortName": "Copper Lanterns"
+    },
+    {
+      "Id": "00d0c0d116d45cd286b4200955a264cf",
+      "Name": "Mira Solano",
+      "Type": "MusicArtist"
+    },
+    {
+      "Id": "2f70da168c1257d391fcabb6a8c788cb",
+      "Name": "Northbound Echo",
+      "Type": "MusicArtist"
+    },
+    {
+      "Id": "9e78f71a565b516091804a4ca69d14cb",
+      "Name": "Velvet Cartography",
+      "Type": "MusicArtist"
+    }
+  ],
+  "TotalRecordCount": 5,
+  "StartIndex": 0
+}

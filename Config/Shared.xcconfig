@@ -1,0 +1,25 @@
+// Shared, non-secret build settings, assigned to the FinMusic project's Debug and Release
+// configurations. Per-developer values (team ID) go in the gitignored Config/Local.xcconfig;
+// copy Config/Local.xcconfig.example to create it.
+//
+// Build settings written directly on the project or a target in project.pbxproj take
+// precedence over this file, so those overrides must be deleted for these values to apply.
+
+IPHONEOS_DEPLOYMENT_TARGET = 18.0
+SWIFT_VERSION = 6.0
+
+// Phase 07: the contact (email or homepage) that LRCLIB requires in the User-Agent of the
+// opt-in lyrics lookup. Empty here: set it in Config/Local.xcconfig. While it's empty, the
+// app offers no lyrics provider at all.
+FINMUSIC_PROVIDER_CONTACT =
+
+// Phase 17: the link rows of Settings › About. Each row is hidden while its value is empty,
+// as here. Set them in Config/Local.xcconfig (or a release configuration) to a project page
+// or a project address, never a personal email. `//` starts a comment in this file, so
+// write web addresses without "https://" (finmusic.example.org/privacy); only HTTPS is used.
+FINMUSIC_PRIVACY_POLICY_URL =
+FINMUSIC_TERMS_URL =
+FINMUSIC_SUPPORT_URL =
+FINMUSIC_SUPPORT_EMAIL =
+
+#include? "Local.xcconfig"
