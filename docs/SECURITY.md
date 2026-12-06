@@ -2,7 +2,7 @@
 
 **Written 2026-12-05 as a single place for rules that already existed.** Nothing here is new: each requirement was set earlier in [`CLAUDE.md`](../CLAUDE.md), [`ARCHITECTURE.md`](ARCHITECTURE.md), [`WORKFLOW.md`](WORKFLOW.md) or a phase, and the "Source" column says where. The verification column repeats what the project's record says; where the record says something was not verified, so does this file.
 
-**DRAFT for the author's review.** § 2 (the threat model) is the one part that was not written down before; it is derived from the existing rules and needs the author's agreement.
+§ 2 (the threat model) is the one part that was not written down before. It was derived from the existing rules and reviewed and agreed by the author on 2026-12-06.
 
 ---
 

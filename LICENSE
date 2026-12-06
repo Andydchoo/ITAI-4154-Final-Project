@@ -1,5 +1,5 @@
 FinMusic
-Copyright (c) 2026 Andy. All rights reserved.
+Copyright (c) 2026 Andy Choo. All rights reserved.
 
 This repository is published so that it can be read and evaluated as a
 course submission. It is not open-source software.
@@ -11,13 +11,13 @@ devices.
 No other rights are granted. In particular, without the copyright holder's
 prior written permission you may not:
 
-  - copy, modify, merge or redistribute the source code, documentation,
-    artwork, app icon, screenshots or any other part of this repository,
-    in whole or in part;
-  - publish or distribute the application or anything derived from it,
-    including through an app store;
-  - use the source code or documentation to train, fine-tune or evaluate
-    machine-learning models.
+- copy, modify, merge or redistribute the source code, documentation,
+  artwork, app icon, screenshots or any other part of this repository,
+  in whole or in part;
+- publish or distribute the application or anything derived from it,
+  including through an app store;
+- use the source code or documentation to train, fine-tune or evaluate
+  machine-learning models.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
